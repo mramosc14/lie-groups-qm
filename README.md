@@ -1,10 +1,10 @@
 # Lie Groups and Lie Algebras Applied to Quantum Mechanics
 
-**Author:** María Ramos Calderón  
-**Supervisor:** Miguel Sánchez Caja  
-**Degree:** Double Bachelor's Degree in Physics and Mathematics (Doble Grado en Física y Matemáticas), Faculty of Sciences, University of Granada  
-**Academic Year:** 2026–2027  
-**Geometry Group Listing:** [Research Group – UGR](https://digap.ugr.es/phdtfm.php)
+- **Author:** María Ramos Calderón  
+- **Supervisor:** Miguel Sánchez Caja  
+- **Degree:** Double Bachelor's Degree in Physics and Mathematics (Doble Grado en Física y Matemáticas), Faculty of Sciences, University of Granada  
+- **Academic Year:** 2026–2027  
+- **Geometry Group Listing:** [Research Group – UGR](https://digap.ugr.es/phdtfm.php)
 ---
 
 ## Overview
